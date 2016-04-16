@@ -1,4 +1,4 @@
-### Making new scrapers
+## Making new scrapers
 Here's the started code used for starting up on writing a new scraper:
 
 ```python
@@ -28,7 +28,7 @@ class ScraperName:
 
 Remember that output goes to JSON files in the given location parameter as the path. Also, the dictionary used to dump the JSON should be an `OrderedDict` to preserve order.
 
-### Testing scrapers
+## Testing scrapers
 
 I test the scrapers using a `test.py` script like the following:
 ```python
