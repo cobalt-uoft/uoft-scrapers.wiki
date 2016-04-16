@@ -19,7 +19,6 @@ class ScraperName:
     @staticmethod
     def scrape(location='.'):
         Scraper.logger.info('ScraperName initialized.')
-        Scraper.logger.info('Not implemented.')
         
         # do the magic here
 
