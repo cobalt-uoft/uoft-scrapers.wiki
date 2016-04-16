@@ -1,4 +1,4 @@
-## How to test
+### Testing scrapers
 
 I test the scrapers using a script similar to the following:
 ```python
@@ -14,3 +14,4 @@ logger.addHandler(ch)
 
 uoftscrapers.ScraperName.scrape(location='./data')
 ```
+Placed at the root of the repo, this will import the `uoftscrapers` from the source and not the one `pip3` is managing.
