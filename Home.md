@@ -2,7 +2,7 @@
 Here's the started code used for starting up on writing a new scraper:
 
 ```python
-from ...scraper import Scraper
+from ..scraper import Scraper
 from bs4 import BeautifulSoup
 from datetime import datetime, date
 from collections import OrderedDict
