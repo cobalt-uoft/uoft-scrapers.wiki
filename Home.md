@@ -1,6 +1,6 @@
 ### Testing scrapers
 
-I test the scrapers using a script similar to the following:
+I test the scrapers using a `test.py` script like the following:
 ```python
 import uoftscrapers
 import logging
