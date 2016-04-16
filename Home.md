@@ -2,10 +2,10 @@
 Here's the started code used for starting up on writing a new scraper:
 
 ```python
-from ..scraper import Scraper
+from ..utils import Scraper
 from bs4 import BeautifulSoup
-from datetime import datetime, date
 from collections import OrderedDict
+from datetime import datetime, date
 import json
 import requests
 import pytz
